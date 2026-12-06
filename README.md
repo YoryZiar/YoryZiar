@@ -115,7 +115,7 @@ Setiap paket kerja melewati satu jalur tetap: **rencana → implementasi → ver
 │  2023  █·······················     26                                    │
 │  2024  ██······················     75                                    │
 │  2025  ████····················    120                                    │
-│  2026  ████████████████████████    761   ◄ permintaan tertinggi           │
+│  2026  ████████████████████████    793   ◄ permintaan tertinggi           │
 └───────────────────────────────────────────────────────────────────────────┘
 
 ┌─ KOMPOSISI KODE (12 repositori publik · 0,96 MB) ─────────────────────────┐
@@ -130,7 +130,6 @@ Setiap paket kerja melewati satu jalur tetap: **rencana → implementasi → ver
 └───────────────────────────────────────────────────────────────────────────┘
 
 ┌─ IRAMA 12 BULAN TERAKHIR ─────────────────────────────────────────────────┐
-│  Des █···················   3                                             │
 │  Jan ····················   0                                             │
 │  Feb ██··················  26                                             │
 │  Mar ███·················  33                                             │
@@ -141,13 +140,14 @@ Setiap paket kerja melewati satu jalur tetap: **rencana → implementasi → ver
 │  Agu ██████··············  73                                             │
 │  Sep ████████████████████ 228   ◄ puncak produktivitas                    │
 │  Okt ████████████········ 137                                             │
-│  Nov ███████·············  83                                             │
+│  Nov ████████············  89                                             │
+│  Des ██··················  24                                             │
 └───────────────────────────────────────────────────────────────────────────┘
 </pre>
 
 | Metrik | Nilai |
 |---|:---:|
-| Kontribusi (12 bulan) | **764** |
+| Kontribusi (12 bulan) | **794** |
 | Pull Request (12 bulan) | **12** |
 | Repositori publik | **14** |
 | Kode publik | **0,96 MB** |
@@ -172,7 +172,7 @@ Setiap paket kerja melewati satu jalur tetap: **rencana → implementasi → ver
 <br />
 
 <!-- stats-updated -->
-`📅 Data statistik diperbarui otomatis: 30 November 2026 WITA · 983 kontribusi sepanjang masa`
+`📅 Data statistik diperbarui otomatis: 07 December 2026 WITA · 1015 kontribusi sepanjang masa`
 
 Berikut hasil pemindaian nyata terhadap repositori ini, bukan klaim:
 
